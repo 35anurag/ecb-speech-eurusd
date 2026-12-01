@@ -1,0 +1,8 @@
+Trades:                 160
+Win rate:               51.9%
+Average per trade:      -0.3 pips (after 1.0 pip cost)
+Total:                  -46 pips
+Max drawdown:           -606 pips
+Beats random strategies: 60.9% of 1000
+
+How to read: beating random ~50% = no edge. Above 95% = interesting, then test on NEW data.

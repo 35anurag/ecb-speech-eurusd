@@ -1,0 +1,7 @@
+signal,window,correlation,p_value,direction_hit_rate,n
+tone,ret_day0,-0.009,0.88,0.465,245
+tone,ret_next1,0.02,0.763,0.478,245
+tone,ret_next5,0.052,0.421,0.522,245
+surprise,ret_day0,0.003,0.964,0.494,245
+surprise,ret_next1,0.009,0.894,0.527,245
+surprise,ret_next5,0.031,0.632,0.535,245

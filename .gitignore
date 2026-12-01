@@ -1,0 +1,13 @@
+data/*
+!data/human_labels.csv
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+.env
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
